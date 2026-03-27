@@ -1,0 +1,49 @@
+header {
+
+
+
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: blue;
+    word-wrap: break-word;
+    color: brown;
+
+
+}
+
+
+section {
+
+    text-transform: uppercase;
+    text-align: center;
+
+
+}
+
+
+
+form {
+
+    color: blue;
+
+
+}
+
+
+p,
+h1 {
+
+    text-decoration: underline;
+    color: brown;
+
+}
+
+
+div {
+
+
+    margin: 200px;
+
+}
